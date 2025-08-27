@@ -1,0 +1,23 @@
+{
+    "name": "mark/php-playground",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Mark\\PhpPlayground\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mark-Finn",
+            "email": "mark.a.finnicum@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "wol-soft/php-json-schema-model-generator": "^0.25.1"
+    },
+    "require": {
+        "wol-soft/php-json-schema-model-generator-production": "^0.19.1",
+        "swaggest/php-code-builder": "^0.2.43",
+        "helmich/schema2class": "^3.3"
+    }
+}

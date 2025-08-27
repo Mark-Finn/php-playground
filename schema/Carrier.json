@@ -1,0 +1,11 @@
+{
+    "type": "object",
+    "required": [
+        "carrierID",
+        "carrierName"
+    ],
+    "properties": {
+        "carrierID": {"type": "string"},
+        "carrierName": {"type": "string"}
+    }
+}
